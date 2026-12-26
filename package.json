@@ -26,7 +26,8 @@
     "icon.svg",
     "cordis.patch.yml",
     "locale/*.json",
-    "assets/icon-180.png",
+    "assets",
+    "screenshots.json",
     "README.md",
     "LICENSE"
   ],
